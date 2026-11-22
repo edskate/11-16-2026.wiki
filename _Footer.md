@@ -1,3 +1,3 @@
 # Hi this is My page 
-# you're going. With me and Dad, Okay?
--  How are you ?
+- Let's study 
+- The best coding platform.
